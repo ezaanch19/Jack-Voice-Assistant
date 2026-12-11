@@ -1,0 +1,11 @@
+SpeechRecognition
+pyttsx3
+PyAudio
+Pillow
+psutil
+pyautogui
+Send2Trash
+pystray
+anthropic
+numpy
+onnxruntime
